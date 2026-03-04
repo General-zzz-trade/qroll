@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64", "pybind11>=2.11"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qroll"
+version = "0.1.0"
+description = "C++ accelerated rolling statistics, technical indicators, and portfolio math"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    {name = "qroll contributors"},
+]
+keywords = ["finance", "rolling-window", "technical-indicators", "portfolio", "cpp", "pybind11"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "numpy>=1.24"]
+bench = ["numpy>=1.24", "pandas>=2.0"]
+
+[tool.setuptools.packages.find]
+where = ["python"]
